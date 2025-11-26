@@ -93,12 +93,25 @@ const AddCar = () => {
         <Row>
           <Col>
             <h2>Add New Car</h2>
-            <Card body style={{ width: "98%", height: "512px", marginBottom: "320px" }} className="">
+            <Card
+              body
+              style={{ width: "98%", height: "512px", marginBottom: "320px" }}
+              className=""
+            >
               <Row>
                 <Col sm={6}>
                   <Form onSubmit={handleSubmit}>
-                    <Form.Group as={Row} className="mb-3" controlId="formPlaintextPassword">
-                      <Form.Label column sm="4" className="labelAddCar" required>
+                    <Form.Group
+                      as={Row}
+                      className="mb-3"
+                      controlId="formPlaintextPassword"
+                    >
+                      <Form.Label
+                        column
+                        sm="4"
+                        className="labelAddCar"
+                        required
+                      >
                         Nama/Tipe Mobil<span className="text-danger">*</span>
                       </Form.Label>
                       <Col sm="8">
@@ -118,7 +131,11 @@ const AddCar = () => {
                       </Col>
                     </Form.Group>
 
-                    <Form.Group as={Row} className="mb-3" controlId="formPlaintextPassword">
+                    <Form.Group
+                      as={Row}
+                      className="mb-3"
+                      controlId="formPlaintextPassword"
+                    >
                       <Form.Label column sm="4" className="labelAddCar">
                         Harga<span className="text-danger">*</span>
                       </Form.Label>
@@ -139,12 +156,21 @@ const AddCar = () => {
                       </Col>
                     </Form.Group>
 
-                    <Form.Group as={Row} className="mb-3" controlId="formPlaintextPassword">
+                    <Form.Group
+                      as={Row}
+                      className="mb-3"
+                      controlId="formPlaintextPassword"
+                    >
                       <Form.Label column sm="4" className="labelAddCar">
                         Foto<span className="text-danger">*</span>
                       </Form.Label>
                       <Col sm="8">
-                        <input type="file" onChange={handleChangePhoto} style={{ width: "100%" }} className="form-control" />
+                        <input
+                          type="file"
+                          onChange={handleChangePhoto}
+                          style={{ width: "100%" }}
+                          className="form-control"
+                        />
 
                         <label
                           style={{
@@ -159,7 +185,11 @@ const AddCar = () => {
                       </Col>
                     </Form.Group>
 
-                    <Form.Group as={Row} className="mb-3" controlId="formPlaintextPassword">
+                    <Form.Group
+                      as={Row}
+                      className="mb-3"
+                      controlId="formPlaintextPassword"
+                    >
                       <Form.Label column sm="4" className="labelAddCar">
                         Kategori<span className="text-danger">*</span>
                       </Form.Label>
@@ -184,21 +214,39 @@ const AddCar = () => {
                       </Col>
                     </Form.Group>
 
-                    <Form.Group as={Row} className="mb-3" controlId="formPlaintextPassword">
+                    <Form.Group
+                      as={Row}
+                      className="mb-3"
+                      controlId="formPlaintextPassword"
+                    >
                       <Form.Label column sm="4" className="labelAddCar">
                         Created at
                       </Form.Label>
                       <Col sm="8">
-                        <Form.Control plaintext readOnly defaultValue="-" style={{ width: "100%" }} />
+                        <Form.Control
+                          plaintext
+                          readOnly
+                          defaultValue="-"
+                          style={{ width: "100%" }}
+                        />
                       </Col>
                     </Form.Group>
 
-                    <Form.Group as={Row} className="mb-3" controlId="formPlaintextPassword">
+                    <Form.Group
+                      as={Row}
+                      className="mb-3"
+                      controlId="formPlaintextPassword"
+                    >
                       <Form.Label column sm="4" className="labelAddCar">
                         Update at
                       </Form.Label>
                       <Col sm="8">
-                        <Form.Control plaintext readOnly defaultValue="-" style={{ width: "100%" }} />
+                        <Form.Control
+                          plaintext
+                          readOnly
+                          defaultValue="-"
+                          style={{ width: "100%" }}
+                        />
                       </Col>
                     </Form.Group>
 
@@ -213,7 +261,10 @@ const AddCar = () => {
                   </Form>
                 </Col>
 
-                <Col sm={6} className="d-flex justify-content-center align-items-center">
+                <Col
+                  sm={6}
+                  className="d-flex justify-content-center align-items-center"
+                >
                   {previewSource && (
                     <img
                       className="textInput"
